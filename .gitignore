@@ -1,0 +1,32 @@
+# Composer dependencies
+/vendor/
+/composer.lock
+# Environment variables
+env
+# PHPStorm and other IDEs
+idea/
+*.iml
+# Node modules (if using frontend tools)
+node_modules/
+# Log files
+*.log
+# Cache and temporary files
+*.cache
+*.tmp
+*.swp
+# PHPUnit test results
+phpunit.result.cache
+# Backup files
+*.bak
+*.orig
+# System files
+DS_Store
+Thumbs.db
+# SASS/SCSS cache
+sass-cache/
+# Laravel-specific (if applicable)
+storage/*.key
+storage/logs/
+bootstrap/cache/
+# Symfony-specific (if applicable)
+var/

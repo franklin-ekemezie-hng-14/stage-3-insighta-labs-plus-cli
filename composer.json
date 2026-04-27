@@ -1,0 +1,31 @@
+{
+    "name": "ifeanyichukwu/stage-3-insighta-labs-plus-cli",
+    "description": "A CLI tool to query data securely from Insighta Labs+ API",
+    "type": "project",
+    "authors": [
+        {
+            "name": "Shadow Walker",
+            "email": "franklynpeter2006@gmail.com"
+        }
+    ],
+    "require": {
+        "symfony/console": "^7.4",
+        "guzzlehttp/guzzle": "^7.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ifeanyichukwu\\Insighta\\": "src/"
+        }
+    },
+    "bin": [
+        "bin/insighta"
+    ],
+    "require-dev": {
+        "pestphp/pest": "^4.6"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}
